@@ -1,0 +1,10 @@
+aidocs/
+build/
+cmake-build-*/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+.DS_Store
+.idea/
+.vscode/
+
